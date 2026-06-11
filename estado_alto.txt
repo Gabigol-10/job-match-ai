@@ -1,0 +1,276 @@
+ANÁLISIS DE COMPATIBILIDAD LABORAL - ESTADO ALTO
+
+========================================
+DATOS DEL CANDIDATO
+========================================
+Nombre: Alejandro Martínez Torres
+Email: alejandro.martinez@email.com
+Teléfono: +1 (415) 789-0123
+Años de Experiencia: 6 años
+
+========================================
+TECNOLOGÍAS IDENTIFICADAS
+========================================
+Frontend:
+- JavaScript (ES6+) - Experto
+- TypeScript - Avanzado
+- React.js (Hooks, Context, Suspense)
+- Next.js 14
+- Redux Toolkit & Redux Saga
+- Vue.js 3 (Composition API)
+- HTML5 & CSS3
+- TailwindCSS
+- Sass/SCSS
+- Material-UI & Ant Design
+- Framer Motion
+- React Query
+- Zustand
+
+Backend:
+- Node.js
+- Express.js
+- NestJS
+- GraphQL (Apollo)
+- REST APIs
+- WebSockets
+- PostgreSQL
+- MongoDB
+- Redis
+
+DevOps & Tools:
+- Docker
+- Kubernetes (básico)
+- AWS (S3, EC2, Lambda, CloudFront)
+- CI/CD (GitHub Actions, GitLab CI)
+- Git & Git Flow
+- Webpack & Vite
+- Jest & React Testing Library
+- Cypress
+- ESLint & Prettier
+
+========================================
+HABILIDADES BLANDAS Y TÉCNICAS
+========================================
+- Arquitectura de frontend escalable
+- Optimización de performance y Core Web Vitals
+- Accesibilidad web (WCAG 2.1 AA)
+- Diseño de sistemas de diseño (Design Systems)
+- Code Review y mentoría
+- Liderazgo técnico
+- Metodologías ágiles (Scrum & Kanban)
+- Comunicación técnica efectiva
+- Documentación técnica
+- TDD y BDD
+- Micro-frontends
+- Server-Side Rendering (SSR)
+- Static Site Generation (SSG)
+
+========================================
+PUESTO SOLICITADO
+========================================
+Título: Senior Frontend Engineer (React/Next.js)
+Empresa: TechFlow Solutions
+Nivel Requerido: Senior
+Experiencia Requerida: 5+ años
+Ubicación: Remoto (US/EU)
+Salario: $120,000 - $160,000 USD
+
+========================================
+REQUISITOS TÉCNICOS DEL PUESTO
+========================================
+Tecnologías Obligatorias:
+- React.js (Hooks, Context API) - Experto
+- Next.js 13/14
+- TypeScript
+- State Management (Redux/Zustand)
+- TailwindCSS o Styled Components
+- Git & GitHub
+- REST APIs & GraphQL
+- Testing (Jest, React Testing Library)
+- Responsive Design & Mobile-first
+- Performance optimization
+- Webpack/Vite
+
+Tecnologías Deseables:
+- AWS o GCP
+- Docker
+- CI/CD pipelines
+- Micro-frontends
+- Storybook
+- Figma/Design tools
+
+Habilidades Requeridas:
+- Arquitectura frontend escalable
+- Liderazgo técnico
+- Mentoría a desarrolladores junior
+- Code Review
+- Metodologías ágiles
+- Optimización de performance
+- Accesibilidad web
+- Colaboración con diseñadores y backend
+
+========================================
+RESULTADO DEL ANÁLISIS
+========================================
+PUNTUACIÓN GLOBAL: 96/100
+
+Desglose de Puntuaciones:
+- Compatibilidad Técnica: 98%
+- Compatibilidad de Experiencia: 100%
+- Compatibilidad de Habilidades: 95%
+
+ESTADO: ALTO - EXCELENTE MATCH
+
+========================================
+ANÁLISIS DETALLADO
+========================================
+
+TECNOLOGÍAS COINCIDENTES (21):
+✓ React.js (nivel experto)
+✓ Next.js 14
+✓ TypeScript (avanzado)
+✓ Redux Toolkit
+✓ Zustand
+✓ TailwindCSS
+✓ Git & GitHub
+✓ REST APIs
+✓ GraphQL
+✓ Jest
+✓ React Testing Library
+✓ Responsive Design
+✓ Webpack & Vite
+✓ AWS
+✓ Docker
+✓ CI/CD (GitHub Actions)
+✓ Performance optimization
+✓ Framer Motion
+✓ Material-UI
+✓ React Query
+✓ Node.js
+
+TECNOLOGÍAS FALTANTES (2):
+✗ Storybook (tecnología deseable)
+✗ Figma avanzado (tecnología deseable)
+
+HABILIDADES COINCIDENTES (12):
+✓ Arquitectura frontend escalable
+✓ Liderazgo técnico
+✓ Mentoría a desarrolladores
+✓ Code Review
+✓ Metodologías ágiles (Scrum & Kanban)
+✓ Optimización de performance
+✓ Accesibilidad web (WCAG)
+✓ Comunicación técnica
+✓ TDD/BDD
+✓ Micro-frontends
+✓ SSR/SSG
+✓ Documentación técnica
+
+HABILIDADES FALTANTES (0):
+✓ Todas las habilidades requeridas están presentes
+
+========================================
+RECOMENDACIONES PARA OPTIMIZACIÓN
+========================================
+
+1. BAJA PRIORIDAD - Agregar Storybook a tu stack incrementaría tu compatibilidad al 98%. Útil para documentación de componentes.
+
+2. BAJA PRIORIDAD - Profundizar en Figma o herramientas de diseño mejoraría la colaboración con equipos de UX/UI.
+
+3. BAJA PRIORIDAD - Certificación AWS Solutions Architect Associate podría diferenciar tu perfil aún más.
+
+4. SUGERENCIA - Compartir proyectos open source o artículos técnicos fortalecería tu marca personal.
+
+5. SUGERENCIA - Preparar casos de estudio de proyectos donde lideraste arquitecturas complejas para entrevistas.
+
+========================================
+FORTALEZAS DESTACADAS
+========================================
+
+✓ EXPERIENCIA SENIOR: 6 años superan el mínimo de 5 años requeridos
+✓ STACK COMPLETO: Dominio del 98% de tecnologías requeridas
+✓ LIDERAZGO TÉCNICO: Experiencia demostrable en mentoría y arquitectura
+✓ TESTING: Sólida cultura de testing con Jest y Cypress
+✓ PERFORMANCE: Experiencia en optimización y Core Web Vitals
+✓ ACCESIBILIDAD: Conocimiento de estándares WCAG 2.1
+✓ METODOLOGÍAS: Experiencia con Scrum y Kanban
+✓ FULLSTACK: Conocimientos de backend complementan perfil frontend
+✓ DEVOPS: Familiaridad con Docker, CI/CD y AWS
+✓ FRAMEWORKS MODERNOS: Next.js 14 y React más recientes
+
+========================================
+VENTAJAS COMPETITIVAS
+========================================
+
+🏆 PERFIL EXCEPCIONAL para el puesto
+🏆 EXPERIENCIA SUPERIOR al promedio de candidatos
+🏆 VERSATILIDAD: Puede trabajar en proyectos complejos independientemente
+🏆 LIDERAZGO: Capacidad para guiar equipos técnicos
+🏆 ARQUITECTURA: Experiencia en diseño de sistemas escalables
+🏆 PERFORMANCE: Especialización en optimización
+🏆 CALIDAD: Fuerte enfoque en testing y buenas prácticas
+
+========================================
+ÁREAS DE OPORTUNIDAD MENORES
+========================================
+
+⚠ STORYBOOK: Herramienta deseable no presente (impacto mínimo)
+⚠ FIGMA: Conocimiento básico vs avanzado (no crítico)
+
+Nota: Estas brechas son MÍNIMAS y fácilmente subsanables en 1-2 semanas.
+
+========================================
+PROYECCIÓN DE PROCESO DE SELECCIÓN
+========================================
+
+Probabilidad de pasar filtro inicial: MUY ALTA (98%)
+Probabilidad de llegar a entrevista técnica: MUY ALTA (95%)
+Probabilidad de pasar entrevista técnica: ALTA (85%)
+Probabilidad de recibir oferta: ALTA (80%)
+
+FACTORES DE ÉXITO:
+- Stack técnico completo y actualizado
+- Experiencia sólida y demostrable
+- Habilidades de liderazgo y mentoría
+- Enfoque en calidad y testing
+- Perfil senior genuino
+
+========================================
+RECOMENDACIONES ESTRATÉGICAS
+========================================
+
+ANTES DE APLICAR:
+✓ Actualizar CV destacando proyectos con Next.js 14
+✓ Preparar portafolio con ejemplos de arquitectura compleja
+✓ Documentar casos de optimización de performance
+✓ Preparar ejemplos de mentoría y liderazgo técnico
+
+DURANTE EL PROCESO:
+✓ Destacar experiencia en micro-frontends
+✓ Enfatizar conocimientos en performance optimization
+✓ Compartir enfoque en accesibilidad y testing
+✓ Demostrar capacidad de toma de decisiones técnicas
+
+NEGOCIACIÓN:
+✓ Tu perfil justifica el rango salarial alto ($150K-$160K)
+✓ Considera negociar equity o bonos por performance
+✓ Valora beneficios como formación continua y conferencias
+
+========================================
+CONCLUSIÓN
+========================================
+
+El perfil del candidato es EXCEPCIONALMENTE COMPATIBLE con el puesto solicitado. Supera ampliamente los requisitos mínimos y posee tecnologías y habilidades que lo posicionan como candidato ideal. La experiencia de 6 años, combinada con un stack técnico moderno y completo, más habilidades de liderazgo técnico, hacen de este perfil uno altamente competitivo.
+
+ESTADO FINAL: EXCELENTE MATCH
+RECOMENDACIÓN: Aplicar con confianza al puesto
+
+PROBABILIDAD ESTIMADA DE OFERTA: 80-85%
+TIEMPO ESTIMADO DE CONTRATACIÓN: 3-4 semanas
+
+El candidato no solo cumple con los requisitos, sino que aporta valor adicional con conocimientos en backend, DevOps y arquitectura avanzada. Es un candidato premium para este rol.
+
+========================================
+Análisis generado: 10/06/2026
+Sistema: JobMatch AI v1.0
+========================================

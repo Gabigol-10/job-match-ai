@@ -1,0 +1,150 @@
+ANÁLISIS DE COMPATIBILIDAD LABORAL - ESTADO BAJO
+
+========================================
+DATOS DEL CANDIDATO
+========================================
+Nombre: Carlos Ramírez López
+Email: carlos.ramirez@email.com
+Teléfono: +52 555-1234-567
+Años de Experiencia: 1 año
+
+========================================
+TECNOLOGÍAS IDENTIFICADAS
+========================================
+- HTML
+- CSS básico
+- JavaScript (nivel inicial)
+- Git (conocimiento básico)
+
+========================================
+HABILIDADES BLANDAS
+========================================
+- Trabajo en equipo
+- Comunicación básica
+- Resolución de problemas
+
+========================================
+PUESTO SOLICITADO
+========================================
+Título: Senior Full Stack Developer
+Empresa: Tech Innovation Corp
+Nivel Requerido: Senior
+Experiencia Requerida: 5+ años
+Ubicación: Remoto
+
+========================================
+REQUISITOS TÉCNICOS DEL PUESTO
+========================================
+Tecnologías Obligatorias:
+- React.js avanzado
+- Node.js y Express
+- TypeScript
+- PostgreSQL
+- MongoDB
+- Docker
+- Kubernetes
+- AWS (EC2, S3, Lambda)
+- Microservicios
+- Redux
+- Next.js
+- GraphQL
+- CI/CD pipelines
+- Jest y Testing Library
+
+Habilidades Requeridas:
+- Arquitectura de software
+- Diseño de sistemas escalables
+- Liderazgo técnico
+- Code Review
+- Metodologías ágiles (Scrum)
+- REST APIs y GraphQL
+- DevOps
+- Seguridad web
+
+========================================
+RESULTADO DEL ANÁLISIS
+========================================
+PUNTUACIÓN GLOBAL: 38/100
+
+Desglose de Puntuaciones:
+- Compatibilidad Técnica: 21%
+- Compatibilidad de Experiencia: 20%
+- Compatibilidad de Habilidades: 15%
+
+ESTADO: BAJO - REQUIERE MEJORAS SIGNIFICATIVAS
+
+========================================
+ANÁLISIS DETALLADO
+========================================
+
+TECNOLOGÍAS COINCIDENTES (2):
+✓ JavaScript (básico)
+✓ Git (básico)
+
+TECNOLOGÍAS FALTANTES (12):
+✗ React.js
+✗ Node.js
+✗ TypeScript
+✗ PostgreSQL
+✗ MongoDB
+✗ Docker
+✗ Kubernetes
+✗ AWS
+✗ Redux
+✗ Next.js
+✗ GraphQL
+✗ Jest
+
+HABILIDADES COINCIDENTES (1):
+✓ Trabajo en equipo
+
+HABILIDADES FALTANTES (7):
+✗ Arquitectura de software
+✗ Diseño de sistemas escalables
+✗ Liderazgo técnico
+✗ Code Review
+✗ Metodologías ágiles
+✗ DevOps
+✗ REST APIs avanzadas
+
+========================================
+RECOMENDACIONES PRIORITARIAS
+========================================
+
+1. ALTA PRIORIDAD - Aprender React.js aumentaría tu compatibilidad en un 15%. Es fundamental para este puesto.
+
+2. ALTA PRIORIDAD - Dominar TypeScript incrementaría tu perfil profesional en un 12%. Tecnología crítica en el stack moderno.
+
+3. ALTA PRIORIDAD - El puesto requiere 5 años de experiencia y registras 1. Es necesario adquirir más experiencia laboral o destacar proyectos personales significativos.
+
+4. MEDIA PRIORIDAD - Agregar experiencia en Node.js y Express para desarrollo backend es esencial.
+
+5. MEDIA PRIORIDAD - Conocimientos en Docker y Kubernetes son necesarios para el despliegue de aplicaciones.
+
+6. MEDIA PRIORIDAD - Familiarizarse con servicios de AWS (EC2, S3, Lambda) mejoraría considerablemente tu perfil.
+
+7. BAJA PRIORIDAD - Certificaciones en tecnologías cloud podrían compensar la falta de experiencia.
+
+========================================
+BRECHAS CRÍTICAS IDENTIFICADAS
+========================================
+
+⚠ EXPERIENCIA: Deficit de 4 años respecto al mínimo requerido
+⚠ STACK TECNOLÓGICO: Solo 14% de coincidencia con el stack requerido
+⚠ HABILIDADES TÉCNICAS: Nivel junior vs nivel senior requerido
+⚠ ARQUITECTURA: Sin experiencia en diseño de sistemas complejos
+⚠ LIDERAZGO: No se identifica experiencia en liderazgo técnico
+
+========================================
+CONCLUSIÓN
+========================================
+
+El perfil del candidato NO es compatible con los requisitos del puesto. Se requiere formación técnica intensiva y experiencia laboral adicional de 3-4 años en tecnologías modernas de desarrollo web. Se recomienda aplicar a posiciones Junior o Trainee que permitan desarrollo profesional antes de aspirar a roles Senior.
+
+PROBABILIDAD DE CONTRATACIÓN: MUY BAJA (10-15%)
+TIEMPO ESTIMADO PARA ALCANZAR REQUISITOS: 3-4 años
+
+========================================
+Análisis generado: 10/06/2026
+Sistema: JobMatch AI v1.0
+========================================

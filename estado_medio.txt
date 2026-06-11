@@ -1,0 +1,195 @@
+ANÁLISIS DE COMPATIBILIDAD LABORAL - ESTADO MEDIO
+
+========================================
+DATOS DEL CANDIDATO
+========================================
+Nombre: María González Fernández
+Email: maria.gonzalez@email.com
+Teléfono: +34 612-345-678
+Años de Experiencia: 3 años
+
+========================================
+TECNOLOGÍAS IDENTIFICADAS
+========================================
+- JavaScript (ES6+)
+- React.js
+- HTML5 y CSS3
+- Sass/SCSS
+- Git y GitHub
+- REST APIs
+- Bootstrap
+- Node.js (básico)
+- Express (básico)
+- MySQL
+- Responsive Design
+- Jest (nivel medio)
+
+========================================
+HABILIDADES BLANDAS
+========================================
+- Trabajo en equipo
+- Metodologías ágiles (Scrum)
+- Comunicación efectiva
+- Resolución de problemas
+- Adaptabilidad
+- Gestión del tiempo
+- Code Review
+
+========================================
+PUESTO SOLICITADO
+========================================
+Título: Frontend Developer (React)
+Empresa: Digital Solutions Inc
+Nivel Requerido: Mid-Level
+Experiencia Requerida: 3 años
+Ubicación: Híbrido - Madrid
+
+========================================
+REQUISITOS TÉCNICOS DEL PUESTO
+========================================
+Tecnologías Obligatorias:
+- React.js (Hooks, Context API)
+- TypeScript
+- Redux o Zustand
+- Next.js
+- TailwindCSS o Material-UI
+- Git flow
+- REST APIs
+- Testing (Jest, React Testing Library)
+- Webpack o Vite
+- Responsive Design
+- CSS3 y animaciones
+
+Habilidades Requeridas:
+- Desarrollo de componentes reutilizables
+- Optimización de performance
+- Accesibilidad web (WCAG)
+- Code Review
+- Metodologías ágiles
+- Trabajo en equipo
+- Integración con APIs backend
+- Versionado de código
+
+========================================
+RESULTADO DEL ANÁLISIS
+========================================
+PUNTUACIÓN GLOBAL: 72/100
+
+Desglose de Puntuaciones:
+- Compatibilidad Técnica: 68%
+- Compatibilidad de Experiencia: 100%
+- Compatibilidad de Habilidades: 75%
+
+ESTADO: MEDIO - BUEN MATCH CON ÁREAS DE MEJORA
+
+========================================
+ANÁLISIS DETALLADO
+========================================
+
+TECNOLOGÍAS COINCIDENTES (8):
+✓ React.js
+✓ JavaScript (ES6+)
+✓ HTML5 y CSS3
+✓ Git
+✓ REST APIs
+✓ Responsive Design
+✓ Jest
+✓ Sass/SCSS
+
+TECNOLOGÍAS FALTANTES (5):
+✗ TypeScript
+✗ Redux/Zustand
+✗ Next.js
+✗ TailwindCSS/Material-UI
+✗ React Testing Library
+
+HABILIDADES COINCIDENTES (6):
+✓ Trabajo en equipo
+✓ Metodologías ágiles (Scrum)
+✓ Code Review
+✓ Resolución de problemas
+✓ Comunicación efectiva
+✓ Gestión del tiempo
+
+HABILIDADES FALTANTES (2):
+✗ Optimización avanzada de performance
+✗ Accesibilidad web (WCAG) especializada
+
+========================================
+RECOMENDACIONES PRIORITARIAS
+========================================
+
+1. ALTA PRIORIDAD - Aprender TypeScript aumentaría tu compatibilidad en un 18%. Es el estándar de la industria para proyectos React modernos.
+
+2. ALTA PRIORIDAD - Dominar Redux o Zustand para gestión de estado incrementaría tu perfil en un 15%. Fundamental para aplicaciones complejas.
+
+3. MEDIA PRIORIDAD - Agregar experiencia en Next.js mejoraría significativamente tu perfil para desarrollo full-stack con React.
+
+4. MEDIA PRIORIDAD - Familiarizarte con TailwindCSS o Material-UI es recomendable para acelerar el desarrollo de interfaces modernas.
+
+5. MEDIA PRIORIDAD - Profundizar en React Testing Library complementaría tus conocimientos de Jest y mejoraría la calidad del código.
+
+6. BAJA PRIORIDAD - Estudiar principios de accesibilidad web (WCAG) te diferenciaría de otros candidatos.
+
+7. BAJA PRIORIDAD - Certificación en React o cursos especializados podrían fortalecer tu candidatura.
+
+========================================
+FORTALEZAS IDENTIFICADAS
+========================================
+
+✓ EXPERIENCIA ADECUADA: Cumples exactamente con los 3 años requeridos
+✓ DOMINIO DE REACT: Sólida base en el framework principal
+✓ METODOLOGÍAS ÁGILES: Experiencia trabajando con Scrum
+✓ TESTING: Conocimientos en Jest para pruebas unitarias
+✓ RESPONSIVE DESIGN: Capacidad para crear interfaces adaptables
+✓ TRABAJO EN EQUIPO: Habilidades colaborativas demostradas
+
+========================================
+BRECHAS IDENTIFICADAS
+========================================
+
+⚠ TYPESCRIPT: Tecnología no presente pero altamente valorada
+⚠ GESTIÓN DE ESTADO: Sin experiencia en Redux/Zustand
+⚠ FRAMEWORK SSR: Next.js no está en tu stack actual
+⚠ LIBRERÍAS UI: Experiencia limitada en frameworks CSS modernos
+⚠ PERFORMANCE: Oportunidad de profundizar en optimización
+
+========================================
+PLAN DE ACCIÓN SUGERIDO
+========================================
+
+CORTO PLAZO (1-2 meses):
+- Completar curso intensivo de TypeScript
+- Convertir proyecto personal a TypeScript
+- Estudiar fundamentos de Redux Toolkit
+- Practicar con TailwindCSS en proyectos pequeños
+
+MEDIANO PLAZO (3-4 meses):
+- Desarrollar proyecto completo con Next.js
+- Implementar arquitectura de componentes escalable
+- Profundizar en optimización de performance
+- Contribuir a proyectos open source en React
+
+========================================
+PROBABILIDAD DE PROCESO DE SELECCIÓN
+========================================
+
+Posibilidad de pasar filtro inicial: ALTA (80%)
+Probabilidad de llegar a entrevista técnica: ALTA (75%)
+Probabilidad de oferta final: MEDIA-ALTA (60-70%)
+
+RECOMENDACIÓN: Aplicar al puesto mientras mejoras las tecnologías faltantes. Tu perfil es competitivo y tienes fundamentos sólidos. Durante el proceso de selección, destaca tu capacidad de aprendizaje y proyectos relevantes con React.
+
+========================================
+CONCLUSIÓN
+========================================
+
+El perfil del candidato es COMPATIBLE con el puesto solicitado. Existe una buena base técnica y la experiencia coincide con lo requerido. Las brechas tecnológicas identificadas son subsanables y no representan obstáculos críticos. Con dedicación de 2-3 meses en áreas específicas, el perfil alcanzaría nivel ALTO.
+
+ESTADO FINAL: MATCH MODERADO-BUENO
+POTENCIAL DE DESARROLLO: ALTO
+
+========================================
+Análisis generado: 10/06/2026
+Sistema: JobMatch AI v1.0
+========================================
